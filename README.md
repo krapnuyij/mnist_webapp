@@ -67,7 +67,9 @@ streamlit run app.py
 ## Demo
 
 웹앱 첫 화면입니다.
+
 ![MNIST 숫자 인식 웹앱 첫 화면](images/demo_1.png)
 
 숫자 0을 그린 후 예측 데모 화면 입니다.
-![MNIST 숫자 인식 웹앱 데모](images/demo_2.png)
+
+![MNIST 숫자 인식 웹앱 데모](images/demo_2.png)g
